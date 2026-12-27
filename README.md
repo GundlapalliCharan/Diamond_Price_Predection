@@ -130,24 +130,3 @@ Run the launcher script:
 *(or double-click `start.bat`)*
 
 ---
-
-### Manual Setup
-
-#### 1. Backend (FastAPI)
-```powershell
-cd backend
-python -m venv venv
-.\venv\Scripts\Activate.ps1
-pip install -r requirements.txt
-python run.py
-```
-- API Endpoint: **http://127.0.0.1:8000**
-- Swagger Documentation: **http://127.0.0.1:8000/docs**
-
-#### 2. Frontend (React)
-```powershell
-cd frontend
-npm install
-npm run dev
-```
-- Application: **http://localhost:5173**
